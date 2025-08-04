@@ -1,0 +1,82 @@
+.dashboard-container {
+  max-width: 500px;
+  margin: 50px auto;
+  padding: 30px;
+  background-color: #f9f9f9;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  font-family: "Segoe UI", sans-serif;
+  text-align: center;
+  margin-top: 0px;
+}
+
+.dashboard-container h2 {
+  font-size: 24px;
+  margin-bottom: 20px;
+  font-weight: bold;
+}
+
+.dashboard-container p {
+  margin: 10px 0;
+  font-size: 16px;
+}
+
+.dashboard-container ul {
+  list-style-type: disc;
+  padding-left: 20px;
+  text-align: left;
+  margin-top: 10px;
+}
+
+.dashboard-container h4 {
+  margin-top: 20px;
+  font-weight: bold;
+  font-size: 18px;
+}
+
+.leaderboard-container {
+  max-width: 350px;
+  margin: 50px auto;
+  margin-top: 50px;
+  padding: 30px;
+  background-color: #f7f7f7;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  font-family: "Segoe UI", sans-serif;
+}
+
+.leaderboard-container table {
+  margin: 20px auto;
+  border-collapse: collapse;
+}
+
+.leaderboard-container th,
+.leaderboard-container td {
+  border: 1px solid #ccc;
+  padding: 10px 15px;
+  text-align: center;
+}
+
+.leaderboard-container th {
+  background-color: #eaeaea;
+  font-weight: bold;
+}
+
+.rewards-section {
+  text-align: center;
+  max-width: 300px;
+  margin: 0 auto;
+  
+}
+
+.rewards-section ul {
+  padding-left: 20px;
+  list-style-position: inside;
+  margin-left: 90px;
+}
+
+.rewards-section li {
+  margin: 4px 0;
+}
+
